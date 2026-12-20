@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "generated_at": "2026-12-20T17:02:45+08:00",
+  "count": 1,
+  "items": [
+    {
+      "repo": "guiguzi502/dsp-lab",
+      "slug": "guiguzi502-dsp-lab",
+      "title_cn": "零依赖 DSP 实验台：FFT/FIR/IIR 全手写",
+      "what": "不装 numpy、不用 matplotlib，把 FFT、FIR、IIR、STFT 用 Python 标准库从零写了一遍。浏览器里拖滑块看波形和频响怎么变，音频页能 A/B 对比处理前后的 WAV。附带 18KB 推导和 20 条实测踩坑记录，其中 8 条是真 bug、7 条是作者自己假设错了。",
+      "for_who": [
+        "信号与系统课的学生",
+        "想搞懂 FFT 内部怎么算的人"
+      ],
+      "not_for": [
+        "要拿来做实时音频处理的人（纯 Python 慢，比 numpy 慢 76~161 倍）"
+      ],
+      "needs": {
+        "language": "zh",
+        "offline": true,
+        "gpu": false,
+        "deps_light": "零依赖",
+        "requires": [
+          "Python 3.9+"
+        ]
+      },
+      "quickstart": {
+        "steps": [
+          "cd dsp-lab",
+          "python run_tests.py   # 360 passed, 约 4 秒",
+          "python app.py          # 打开 http://127.0.0.1:8765"
+        ],
+        "minutes": 1,
+        "verified_on": "Windows 11 + Python 3.12.10"
+      },
+      "verified": {
+        "date": "2026-12-20",
+        "status": "ran",
+        "minutes": 1,
+        "where": "Windows-11-10.0.26300-SP0",
+        "exit_code": 0,
+        "stuck_at": null
+      },
+      "pitfalls": [
+        "Windows 上 PATH 里的 python 可能是微软商店的占位程序（0.0.0.0），要用 python.exe 的绝对路径",
+        "纯 Python FFT 比 numpy 慢 76~161 倍，别拿去实时处理"
+      ],
+      "license": "MIT",
+      "license_ok": true,
+      "category": "learning",
+      "hot_metric": {
+        "stars": 0,
+        "pushed_at": "2026-11-26"
+      },
+      "sources": [
+        "README",
+        "own-run"
+      ]
+    }
+  ]
+}

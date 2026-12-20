@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>零依赖 DSP 实验台：FFT/FIR/IIR 全手写 · github-cn-lab</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html">github-cn-lab</a>
+  <span class="tagline">给中文开发者的 GitHub 实测清单</span>
+</header>
+<main>
+<article>
+  <p class="back"><a href="index.html">← 返回清单</a></p>
+  <h1>零依赖 DSP 实验台：FFT/FIR/IIR 全手写</h1>
+  <p class="repo-line"><code>guiguzi502/dsp-lab</code> ·
+     <span class="status status-ran">跑通</span> ·
+     MIT</p>
+  <p class="what">不装 numpy、不用 matplotlib，把 FFT、FIR、IIR、STFT 用 Python 标准库从零写了一遍。浏览器里拖滑块看波形和频响怎么变，音频页能 A/B 对比处理前后的 WAV。附带 18KB 推导和 20 条实测踩坑记录，其中 8 条是真 bug、7 条是作者自己假设错了。</p>
+  <h3>适合谁</h3><ul><li>信号与系统课的学生</li><li>想搞懂 FFT 内部怎么算的人</li></ul>
+  <h3>5 分钟跑起来</h3>
+  <ol class="steps"><li><code>cd dsp-lab</code></li><li><code>python run_tests.py   # 360 passed, 约 4 秒</code></li><li><code>python app.py          # 打开 http://127.0.0.1:8765</code></li></ol>
+  <h3>坑</h3>
+  <ul class="pitfalls"><li>Windows 上 PATH 里的 python 可能是微软商店的占位程序（0.0.0.0），要用 python.exe 的绝对路径</li><li>纯 Python FFT 比 numpy 慢 76~161 倍，别拿去实时处理</li></ul>
+  <h3>实测记录</h3>
+  <table class="kv">
+    <tr><th>状态</th><td>跑通</td></tr>
+    <tr><th>耗时</th><td>1 分钟</td></tr>
+    <tr><th>环境</th><td>Windows-11-10.0.26300-SP0</td></tr>
+    <tr><th>日期</th><td>2026-12-20</td></tr>
+    <tr><th>许可</th><td>MIT</td></tr>
+    <tr><th>语言</th><td>zh</td></tr>
+  </table>
+  <p class="src">来源：<a href="https://github.com/guiguzi502/dsp-lab">github.com/guiguzi502/dsp-lab</a></p>
+</article>
+</main>
+<footer>
+  <a href="https://github.com/guiguzi502/github-cn-lab">源码</a> ·
+  每条记录都含实测：跑没跑通、耗时、卡在哪
+</footer>
+</body>
+</html>

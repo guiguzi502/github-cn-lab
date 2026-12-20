@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>GitHub 中文伴侣</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <span class="logo">中</span>
+    <div>
+      <strong>GitHub 中文伴侣</strong>
+      <div class="sub">v0.1.0</div>
+    </div>
+  </header>
+
+  <label class="row">
+    <input type="checkbox" id="toggle">
+    <span>在仓库页显示中文导读卡</span>
+  </label>
+
+  <div class="row stats">
+    <span>已收录 <b id="count">-</b> 个仓库</span>
+    <span id="updated" class="muted"></span>
+  </div>
+
+  <div class="actions">
+    <button id="refresh" type="button">手动更新索引</button>
+    <button id="clear" type="button">清空本地缓存</button>
+  </div>
+
+  <div id="msg" class="msg" role="status"></div>
+
+  <footer>
+    <a href="https://github.com/guiguzi502/github-cn-lab" target="_blank" rel="noopener">github-cn-lab</a>
+    <span class="muted">· 数据来自公开实测</span>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>
