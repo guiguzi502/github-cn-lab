@@ -7,7 +7,7 @@
 1. 地址栏打开 `chrome://extensions/`（Edge 是 `edge://extensions/`）
 2. 右上角打开「开发者模式」
 3. 点「加载已解压的扩展程序」→ 选中 `F:\ai-lab\projects\github-cn-lab\extension`
-4. 工具栏出现蓝色「中」图标 → 打开 https://github.com/guiguzi502/dsp-lab
+4. 工具栏出现蓝色「中」图标 → 打开 https://github.com/guiguzi502/dsp-lab（站点看 https://guiguzi502.github.io/github-cn-lab/site/）
    → 仓库页左侧（或顶部）应出现「中文导读」卡片：标题 / 适合谁 / 5 分钟跑起来 / 坑 / 实测记录
 
 ## 2. 手测清单（6 条，逐条打勾）

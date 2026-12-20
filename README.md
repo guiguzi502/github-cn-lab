@@ -18,6 +18,8 @@ data/items/*.json  ──build_index.py──▶  data/index.json
                                             └──copy──▶  extension/data/index.json
 ```
 
+**站点**：https://guiguzi502.github.io/github-cn-lab/site/
+
 **零依赖**：脚本只用 Python 标准库；扩展是原生 JS，没有 npm、没有构建链、没有后端服务器。
 
 ## 快速开始
